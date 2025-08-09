@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Simple card utility */
+.card {
+  @apply rounded-2xl shadow-md overflow-hidden border border-neutral-200 bg-white;
+}
+.card-body {
+  @apply p-4;
+}
+.aspect-video {
+  aspect-ratio: 16 / 9;
+}
